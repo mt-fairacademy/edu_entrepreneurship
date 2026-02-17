@@ -1,1 +1,1 @@
-# edu_entrepreneurship
+# fair_edu_entrepreneurship
